@@ -1,6 +1,6 @@
 {
  "demo": false,
- "generated_at": "2026-12-16T02:31:59Z",
+ "generated_at": "2026-12-16T17:28:49Z",
  "sources": {
   "cli": "OCDE (SDMX)",
   "spx": "FRED"
@@ -14,7 +14,7 @@
    "threshold": "≥ 50 %",
    "ok": false,
    "ref_month": "2026-11",
-   "published": "2026-11-24",
+   "published": "2026-12-16",
    "detail": "7 des 17 pays en hausse",
    "history": [
     [
@@ -120,33 +120,37 @@
   "indpro": {
    "label": "Production industrielle",
    "code": "FRED · INDPRO · glissement annuel",
-   "value": 0.01659,
-   "display": "+1,7 %",
+   "value": 0.01841,
+   "display": "+1,8 %",
    "threshold": "> 0 %",
    "ok": true,
-   "ref_month": "2026-10",
-   "published": "2026-11-24",
+   "ref_month": "2026-11",
+   "published": "2026-12-16",
    "detail": "indice mensuel, base 2017 = 100",
    "history": [
     [
+     "2026-11",
+     0.01841
+    ],
+    [
      "2026-10",
-     0.01659
+     0.01832
     ],
     [
      "2026-09",
-     0.01673
+     0.0181
     ],
     [
      "2026-08",
-     0.01143
+     0.01313
     ],
     [
      "2026-07",
-     0.0092
+     0.00963
     ],
     [
      "2026-06",
-     0.00937
+     0.00907
     ],
     [
      "2026-05",
@@ -219,10 +223,6 @@
     [
      "2024-12",
      -0.00055
-    ],
-    [
-     "2024-11",
-     -0.01154
     ]
    ],
    "fmt": "pct1",
@@ -231,21 +231,25 @@
   "rrsfs": {
    "label": "Ventes de détail réelles",
    "code": "FRED · RRSFS · glissement annuel",
-   "value": 0.0275,
-   "display": "+2,7 %",
+   "value": 0.02425,
+   "display": "+2,4 %",
    "threshold": "> 0 %",
    "ok": true,
-   "ref_month": "2026-09",
-   "published": "2026-11-17",
+   "ref_month": "2026-11",
+   "published": "2026-12-16",
    "detail": "ventes déflatées par l'IPC, données avancées",
    "history": [
+    [
+     "2026-11",
+     0.02425
+    ],
     [
      "2026-10",
      null
     ],
     [
      "2026-09",
-     0.0275
+     0.02738
     ],
     [
      "2026-08",
@@ -285,7 +289,7 @@
     ],
     [
      "2025-11",
-     0.00178
+     0.00072
     ],
     [
      "2025-10",
@@ -330,10 +334,6 @@
     [
      "2024-12",
      0.00829
-    ],
-    [
-     "2024-11",
-     0.00171
     ]
    ],
    "fmt": "pct1",
