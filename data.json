@@ -1,6 +1,6 @@
 {
  "demo": false,
- "generated_at": "2026-12-31T14:48:58Z",
+ "generated_at": "2027-01-01T15:15:13Z",
  "sources": {
   "cli": "OCDE (SDMX)",
   "spx": "FRED"
@@ -378,6 +378,6 @@
   ]
  },
  "next_ggc": "Prochaine évaluation : 2027-01-15",
- "next_gtt": "Prochaine évaluation : 2026-12-31",
+ "next_gtt": "Prochaine évaluation : 2027-01-29",
  "calendar": []
 }
